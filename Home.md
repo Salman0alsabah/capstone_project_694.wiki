@@ -38,6 +38,7 @@ Ensuring the interface is intuitive, accessible on various devices, and visually
 Creating a visually appealing dashboard for users to monitor transactions in real-time, with settings for alerts.
 
 Users can access a repository within the interface to stay informed about potential threats and scams.
+
 ==============================================================================================================================================
 
 
