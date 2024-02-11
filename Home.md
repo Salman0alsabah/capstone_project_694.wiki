@@ -53,7 +53,8 @@ Developers' Notes:
 We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
 
 ==============================================================================================================================================
-Technology Stack;
+
+Technology Stack:
 
 Programming language -> Python.
 
