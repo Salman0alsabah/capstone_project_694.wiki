@@ -51,6 +51,8 @@ Our user-centric interface, coupled with the innovative Fraudulent Website Repos
 About the Developers:
 We are a group of three developers that determined to build a solution for scams that use links to harm people financially.
 
+==============================================================================================================================================
+
 Developers' Notes:
 We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
 
