@@ -4,6 +4,9 @@ AI-Powered Fraud Detection project
 
 According to the Global State of Scams 2023 Report, which surveyed 49,459 people across 43 countries, a significant 25.5% of the global population amounts to approximately 2.014 billion people was affected by scams or identity theft in the last 12 months, leading to financial losses estimated at $1.026 trillion​
 
+
+==============================================================================================================================================
+
 Why is it different?
 
 Our system stands out by not only detecting fraudulent activities but also actively saving and cataloging information about the identified fraudulent websites. This feature enhances user awareness, allowing them to stay informed about potential threats and scams.
@@ -11,9 +14,13 @@ Our system stands out by not only detecting fraudulent activities but also activ
 Why are people going to use it?
 People will use the AI-powered Personal Finance Advisor and Fraud Detection System for the sense of security it provides, the personalized financial guidance it offers, the time-saving benefits, and the overall improvement in their financial literacy and decision-making.
 
+==============================================================================================================================================
+
 Effect on planet:
 
 The AI-powered Fraud Detection System indirectly contributes to environmental sustainability by promoting paperless transactions, encouraging energy-efficient practices, enabling remote accessibility, ensuring compliance with environmental regulations, and prioritizing data center efficiency. While the primary focus is on financial security and user empowerment, these features align with eco-friendly practices and contribute to a more sustainable technological ecosystem.
+
+==============================================================================================================================================
 
 
 MVP:
@@ -31,6 +38,7 @@ Ensuring the interface is intuitive, accessible on various devices, and visually
 Creating a visually appealing dashboard for users to monitor transactions in real-time, with settings for alerts.
 
 Users can access a repository within the interface to stay informed about potential threats and scams.
+==============================================================================================================================================
 
 
 Social Impact:
@@ -43,7 +51,7 @@ We are a group of three developers that determined to build a solution for scams
 Developers' Notes:
 We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
 
-
+==============================================================================================================================================
 Technology Stack;
 
 Programming language -> Python.
@@ -52,11 +60,13 @@ Database -> MySQL.
 
 API for second verification of bad links -> urlscan.io 
 
+==============================================================================================================================================
 
 Upcoming Updates:
 
 - writing algorithm to enhance the scam detection feature.
 
+==============================================================================================================================================
 
 Future developments:
 - Implement real-time alert system for detecting suspicious transaction
