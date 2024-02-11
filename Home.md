@@ -44,6 +44,12 @@ Developers' Notes:
 We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
 
 
+Technology Stack;
+
+Programming language -> Python.
+Database -> MySQL.
+API for second verification of bad links -> urlscan.io 
+
 Upcoming Updates:
 
 - writing algorithm to enhance the scam detection feature.
