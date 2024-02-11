@@ -47,8 +47,11 @@ We have developed the AI and tested it. In this sprint, we will see the places w
 Technology Stack;
 
 Programming language -> Python.
+
 Database -> MySQL.
+
 API for second verification of bad links -> urlscan.io 
+
 
 Upcoming Updates:
 
