@@ -79,8 +79,15 @@ Future developments:
 - Develop a visually appealing real-time monitoring dashboard
 - Ensure the interface includes easy access to the scam repository
 
+==============================================================================================================================================
 
 
+UI snapshots: In the work.
+
+
+==============================================================================================================================================
+
+User Manual: in the work.
 
 
 
