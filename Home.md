@@ -63,11 +63,13 @@ Developers' Notes:
 
 Technology Stack:
 
-Programming language -> Python.
+backend code -> Python.
 
 Database -> MySQL.
 
 API for second verification of bad links -> urlscan.io 
+
+interface -> using Python.
 
 ==============================================================================================================================================
 
