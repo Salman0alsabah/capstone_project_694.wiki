@@ -26,18 +26,18 @@ The AI-powered Fraud Detection System indirectly contributes to environmental su
 MVP:
 
  Build a AI that detects a fraud website:
-Offering instant, customizable alerts for suspicious transactions, ensuring users are promptly informed and empowered to take immediate action.
+  -Offering instant, customizable alerts for suspicious transactions, ensuring users are promptly informed and empowered to take immediate action.
 
-Utilizing state-of-the-art machine learning algorithms to analyze user behavior and detect anomalies in financial transactions, providing an unparalleled level of security.
+ -Utilizing state-of-the-art machine learning algorithms to analyze user behavior and detect anomalies in financial transactions, providing an unparalleled level of security.
 
-Implementing a feature that automatically saves and catalogs information about detected fraudulent websites.
+ -Implementing a feature that automatically saves and catalogs information about detected fraudulent websites.
 
 User-Friendly Interface Design:
-Ensuring the interface is intuitive, accessible on various devices, and visually engaging for a positive user experience.
+ -Ensuring the interface is intuitive, accessible on various devices, and visually engaging for a positive user experience.
 
-Creating a visually appealing dashboard for users to monitor transactions in real-time, with settings for alerts.
+ -Creating a visually appealing dashboard for users to monitor transactions in real-time, with settings for alerts.
 
-Users can access a repository within the interface to stay informed about potential threats and scams.
+ -Users can access a repository within the interface to stay informed about potential threats and scams.
 
 ==============================================================================================================================================
 
