@@ -54,8 +54,11 @@ We are a group of three developers that determined to build a solution for scams
 ==============================================================================================================================================
 
 Developers' Notes:
-We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
+- We have developed the AI and tested it. In this sprint, we will see the places where the AI lacks and improve on them.
 
+- we also use the database to store bad link information.
+
+- to increase confident we have used API to ensure the links are good.
 ==============================================================================================================================================
 
 Technology Stack:
