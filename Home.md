@@ -58,7 +58,7 @@ Developers' Notes:
 
 - we also use the database to store bad link information.
 
-- to increase confident we have used API to ensure the links are good.
+- to increase confidence we have used API to ensure the links are good.
 ==============================================================================================================================================
 
 Technology Stack:
@@ -75,7 +75,10 @@ interface -> using Python.
 
 Upcoming Updates:
 
-- writing algorithm to enhance the scam detection feature.
+- More work on the interface.
+- Making a user-friendly interface.
+- Putting the backend with the front-end
+
 
 ==============================================================================================================================================
 
