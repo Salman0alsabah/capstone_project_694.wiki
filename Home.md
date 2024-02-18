@@ -63,7 +63,7 @@ Developers' Notes:
 
 Technology Stack:
 
-backend code -> Python.
+backend code and AI -> Python.
 
 Database -> MySQL.
 
