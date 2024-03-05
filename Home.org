@@ -1,6 +1,7 @@
 AI-Powered Fraud Detection project
 	
 Introduction
+
 According to the Global State of Scams 2023 Report, which surveyed 49,459 people across 43 countries, a significant 25.5% of the global population amounts to approximately 2.014 billion people was affected by scams or identity theft in the last 12 months, leading to financial losses estimated at $1.026 trillion
 
 
