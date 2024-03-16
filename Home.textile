@@ -65,23 +65,20 @@ We are a group of three developers that are determined to build a solution for s
 
 *Upcoming Updates:*
 
-• Making a screen alert message regarding fraudulent sites.
+• Alert settings.
 
-• Creating an option in user interface to access all the fraudulent website that has been detected.
+• Exploring new functions.
+
+• Maybe improving on the design if possible 
 
 
 *Future developments:*
 
-• Develop a visually appealing real-time monitoring dashboard.
+• Exploring new functions.
 
 • Creating more functionality for our existing software.
 
 *UI snapshots:* Latest.
- 
-
-
-
-
-
+ !https://im.ge/i/Screenshot-2024-03-16-at-1-11-48PM.RNhZCm https://im.ge/i/Screenshot-2024-03-16-at-1-10-46PM.RNhW7f https://im.ge/i/Screenshot-2024-03-16-at-1-10-59PM.RNhgcP https://im.ge/i/Screenshot-2024-03-16-at-1-11-30PM.RNhcip!
 
 *User Manual:* In work.
