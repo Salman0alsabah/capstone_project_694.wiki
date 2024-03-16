@@ -79,6 +79,5 @@ We are a group of three developers that are determined to build a solution for s
 • Creating more functionality for our existing software.
 
 *UI snapshots:* Latest.
-!https://im.ge/i/Screenshot-2024-03-16-at-1-11-48PM.RNhZCm !
 
 *User Manual:* In work.
