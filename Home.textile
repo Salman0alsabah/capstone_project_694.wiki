@@ -65,18 +65,20 @@ We are a group of three developers that are determined to build a solution for s
 
 *Upcoming Updates:*
 
-• Alert settings.
 
-• Exploring new functions.
+•  working on the algorithm. 
 
-• Maybe improving on the design if possible 
+•  Maybe improving on the design if possible 
 
+• Also more exploration
 
 *Future developments:*
 
 • Exploring new functions.
 
 • Creating more functionality for our existing software.
+
+
 
 *UI snapshots:* Latest.
 
