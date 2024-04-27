@@ -70,8 +70,6 @@ We are a group of three developers that are determined to build a solution for s
 
 •  working on the algorithm. 
 
-•  Maybe improving on the design if possible 
-
 • Also more exploration
 
 *Future developments:*
@@ -83,5 +81,16 @@ We are a group of three developers that are determined to build a solution for s
 
 
 *UI snapshots:* Latest.
+
+<img width="226" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a385968e-8039-4b2e-b395-15622f6f9389">
+
+<img width="214" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/970fa68e-441c-473a-a240-f24303a36ed0">
+
+<img width="222" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/bee33535-d7d2-43d9-a00b-2e04d3058fd8">
+
+<img width="262" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a07f2499-a069-408d-b8fc-9d060a81561e">
+
+<img width="798" alt="Screenshot 2024-03-30 at 5 13 48 PM" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/31454604-f1a9-4149-86e5-4447086288b3">
+
 
 *User Manual:* In work.
