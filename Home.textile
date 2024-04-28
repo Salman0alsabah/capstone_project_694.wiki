@@ -82,15 +82,30 @@ We are a group of three developers that are determined to build a solution for s
 
 *UI snapshots:* Latest.
 
-<img width="226" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a385968e-8039-4b2e-b395-15622f6f9389">
+<img width="262" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a385968e-8039-4b2e-b395-15622f6f9389">
 
-<img width="214" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/970fa68e-441c-473a-a240-f24303a36ed0">
+<img width="262" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/970fa68e-441c-473a-a240-f24303a36ed0">
 
-<img width="222" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/bee33535-d7d2-43d9-a00b-2e04d3058fd8">
+<img width="262" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/bee33535-d7d2-43d9-a00b-2e04d3058fd8">
 
 <img width="262" alt="image" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a07f2499-a069-408d-b8fc-9d060a81561e">
 
-<img width="798" alt="Screenshot 2024-03-30 at 5 13 48 PM" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/31454604-f1a9-4149-86e5-4447086288b3">
+<img width="262" alt="Screenshot 2024-03-30 at 5 13 48 PM" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/31454604-f1a9-4149-86e5-4447086288b3">
+
+<img width="262" alt="Screenshot 2024-04-27 at 5 01 43 PM" src="https://github.com/Salman0alsabah/capstone_project_694/assets/91236711/a0e3871e-0814-45dd-9a51-7e622684feff">
 
 
-*User Manual:* In work.
+*User Manual:* 
+
+
+1. Log in/sign up using google.
+
+2. the user dashboard shows up.
+
+3. there are three choices on the left(check link, link catalog, AI chatbot).
+
+4. clicking on the check link, a button will appear and to use it just copy the link and click the button.
+
+5. clicking on the link catalog, will show all the links we have in our database that is bad.
+
+6. clicking on the link AI chatbot, will appear the chat window to chat with the bot.
